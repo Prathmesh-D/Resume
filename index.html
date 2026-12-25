@@ -21,7 +21,8 @@
   <div class="split-layout">
     <!-- Left dark sticky sidebar -->
     <aside class="sidebar">
-      <div class="sidebar-top">
+      <div class="sidebar-sticky">
+        <div class="sidebar-top">
         <h1 class="headline">SOFTWARE<br>ENGINEER</h1>
 
         <p class="subtitle">
@@ -150,6 +151,7 @@
           </li>
         </ul>
       </section>
+      </div>
     </aside>
 
     <!-- Right warm off-white resume stage -->
@@ -240,58 +242,6 @@
 
     <div class="footer-wordmark" aria-hidden="true">Prathmesh</div>
   </footer>
-
-  <!-- Floating dark pill navigation -->
-  <nav class="pill-nav" aria-label="Primary navigation">
-    <div class="pill-menu" id="pill-menu" hidden>
-      <a href="#resume" class="pill-menu-link">Resume</a>
-      <a href="PrathmeshResume.pdf" download="PrathmeshResume.pdf" class="pill-menu-link">Download PDF</a>
-      <a href="https://prathmeshdev.framer.website/work#hero-section" target="_blank" rel="noopener noreferrer" class="pill-menu-link">
-        <span>Portfolio</span>
-        <span aria-hidden="true">&#x2197;</span>
-      </a>
-      <a href="https://github.com/Prathmesh-D" target="_blank" rel="noopener noreferrer" class="pill-menu-link">
-        <span>GitHub</span>
-        <span aria-hidden="true">&#x2197;</span>
-      </a>
-      <a href="https://linkedin.com/in/prathmesh-deshkar/" target="_blank" rel="noopener noreferrer" class="pill-menu-link">
-        <span>LinkedIn</span>
-        <span aria-hidden="true">&#x2197;</span>
-      </a>
-      <a href="mailto:pdeshkar350@gmail.com" class="pill-menu-link">Email</a>
-    </div>
-
-    <div class="pill-bar">
-      <a href="#top" class="pill-brand">Prathmesh</a>
-
-      <a
-        href="PrathmeshResume.pdf"
-        download="PrathmeshResume.pdf"
-        class="pill-download-mobile"
-        aria-label="Download Resume PDF"
-      >
-        <span>Download</span>
-        <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-          <path d="M6 2v6.75M3 6.25 6 9.25l3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
-
-      <button
-        type="button"
-        class="pill-toggle"
-        id="pill-toggle"
-        aria-expanded="false"
-        aria-controls="pill-menu"
-        aria-label="Open menu"
-      >
-        <svg width="16" height="4" viewBox="0 0 16 4" fill="none" aria-hidden="true">
-          <circle cx="2" cy="2" r="1.5" fill="currentColor"/>
-          <circle cx="8" cy="2" r="1.5" fill="currentColor"/>
-          <circle cx="14" cy="2" r="1.5" fill="currentColor"/>
-        </svg>
-      </button>
-    </div>
-  </nav>
 
   <!-- PDF.js (v3.11.174) from cdnjs with plain fallback if loading fails -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>

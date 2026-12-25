@@ -65,18 +65,23 @@ body {
 }
 
 .sidebar {
-  position: sticky;
-  top: 0;
-  height: 100vh;
+  position: relative;
+  align-self: stretch;
   background-color: var(--ink);
   color: var(--bg);
+  overflow: clip;
+  touch-action: pan-x pan-y;
+}
+
+.sidebar-sticky {
+  position: sticky;
+  top: 0;
+  height: min(100vh, 880px);
   padding: 40px 32px 32px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 32px;
-  overflow: hidden;
-  touch-action: pan-x pan-y;
 }
 
 .sidebar::before,
@@ -217,7 +222,13 @@ body {
     transform 0.14s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.icon-btn:hover::after,
+@media (hover: hover) {
+  .icon-btn:hover::after {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
 .icon-btn:focus-visible::after {
   opacity: 1;
   transform: translate(-50%, 0);
@@ -296,10 +307,6 @@ body {
 .footer-pill:focus-visible,
 .footer-pill-ghost:focus-visible,
 .footer-contact:focus-visible,
-.pill-brand:focus-visible,
-.pill-toggle:focus-visible,
-.pill-download-mobile:focus-visible,
-.pill-menu-link:focus-visible,
 .zoom-btn:focus-visible,
 .pdf-link:focus-visible {
   outline: 2px solid var(--ink);
@@ -307,8 +314,7 @@ body {
 }
 
 .sidebar *:focus-visible,
-.site-footer *:focus-visible,
-.pill-nav *:focus-visible {
+.site-footer *:focus-visible {
   outline-color: var(--bg);
 }
 
@@ -782,127 +788,20 @@ body {
 }
 
 /* =========================================================
-   Floating dark "Prathmesh" pill nav
-   ========================================================= */
-
-.pill-nav {
-  position: fixed;
-  left: 50%;
-  bottom: 18px;
-  transform: translateX(-50%);
-  z-index: 40;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-}
-
-.pill-bar {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 6px 6px 6px 16px;
-  background-color: var(--ink);
-  color: var(--bg);
-  border-radius: 10px;
-  border: 1px solid rgba(242, 240, 236, 0.14);
-  box-shadow: 0 12px 28px -8px rgba(0, 0, 0, 0.34);
-  min-width: 224px;
-  justify-content: space-between;
-}
-
-.pill-brand {
-  color: var(--bg);
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: -0.015em;
-  padding: 4px 2px;
-  white-space: nowrap;
-}
-
-.pill-download-mobile {
-  display: none;
-  align-items: center;
-  gap: 4px;
-  padding: 6px 10px;
-  border-radius: 6px;
-  background-color: #2B2B29;
-  color: var(--bg);
-  text-decoration: none;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  white-space: nowrap;
-}
-
-.pill-toggle {
-  appearance: none;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 38px;
-  height: 28px;
-  border: none;
-  border-radius: 6px;
-  background-color: var(--bg);
-  color: var(--ink);
-  cursor: pointer;
-  transition:
-    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
-    background-color 0.18s ease;
-}
-
-.pill-toggle:hover {
-  background-color: #FFFFFF;
-  transform: scale(1.04);
-}
-
-.pill-menu {
-  width: 224px;
-  padding: 6px;
-  background-color: var(--ink);
-  color: var(--bg);
-  border-radius: 10px;
-  border: 1px solid rgba(242, 240, 236, 0.14);
-  box-shadow: 0 12px 28px -8px rgba(0, 0, 0, 0.34);
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.pill-menu[hidden] {
-  display: none;
-}
-
-.pill-menu-link {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 8px 10px;
-  border-radius: 6px;
-  color: var(--bg);
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-}
-
-.pill-menu-link:hover {
-  background-color: #262624;
-}
-
-/* =========================================================
    Responsive Layout
    ========================================================= */
 
-@media (max-width: 960px) {
+@media (max-width: 1024px) {
   .split-layout {
     grid-template-columns: 1fr;
     min-height: auto;
   }
 
   .sidebar {
+    align-self: auto;
+  }
+
+  .sidebar-sticky {
     position: static;
     height: auto;
     padding: 28px 20px 26px;
@@ -910,7 +809,7 @@ body {
   }
 
   .headline {
-    font-size: clamp(32px, 8vw, 50px);
+    font-size: clamp(32px, 6.5vw, 50px);
   }
 
   .resume-stage {
@@ -944,16 +843,25 @@ body {
 
   .footer-wordmark {
     margin-top: 32px;
-    padding-bottom: 58px;
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 768px), (pointer: coarse) {
+  .sidebar-projects {
+    display: none;
+  }
+
+  .sheet-stage {
+    display: flex;
+    flex-direction: column;
+  }
+
   .sheet-controls {
+    position: static;
+    align-self: flex-end;
+    margin-bottom: 8px;
     opacity: 1;
     pointer-events: auto;
-    top: 8px;
-    right: 8px;
   }
 
   .sheet {
@@ -966,54 +874,79 @@ body {
 }
 
 @media (max-width: 640px) {
-  .sidebar {
-    padding: 22px 16px 22px;
-    gap: 22px;
+  .sidebar-sticky {
+    padding: 20px 16px 20px;
+    gap: 16px;
+  }
+
+  .headline {
+    font-size: clamp(28px, 8.2vw, 40px);
   }
 
   .subtitle {
-    margin-top: 12px;
-    font-size: 14px;
+    margin-top: 10px;
+    font-size: 13.5px;
+    line-height: 1.42;
   }
 
   .hero-actions {
-    margin-top: 18px;
+    margin-top: 14px;
+    gap: 6px;
+  }
+
+  .portfolio-action {
+    margin-top: 7px;
+  }
+
+  .social-actions {
+    margin-top: 8px;
+    gap: 7px;
   }
 
   .btn {
-    font-size: 11px;
-    padding: 8px 12px;
+    font-size: 12px;
+    padding: 9px 14px;
   }
 
-  .project-row {
-    padding: 12px 0;
+  .icon-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
   }
 
-  .project-name,
-  .project-desc {
-    font-size: 13px;
+  .icon-btn svg {
+    width: 15px;
+    height: 15px;
   }
 
   .resume-stage {
-    padding: 16px 12px 44px;
+    padding: 12px 10px 44px;
   }
 
-  .pill-nav {
-    bottom: 12px;
+  .site-footer {
+    padding-top: 44px;
   }
 
-  .pill-bar {
-    min-width: 0;
-    gap: 8px;
-    padding: 5px 5px 5px 14px;
+  .footer-inner {
+    padding: 0 20px;
   }
 
-  .pill-download-mobile {
-    display: inline-flex;
+  .footer-tagline {
+    font-size: 36px;
   }
 
-  .pill-menu {
-    width: 248px;
+  .footer-label {
+    font-size: 18px;
+    margin-bottom: 14px;
+  }
+
+  .footer-pill {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .footer-wordmark {
+    margin-top: 48px;
   }
 }
 
@@ -1037,7 +970,6 @@ body {
   .footer-pill-ghost,
   .footer-arrow,
   .footer-contact,
-  .pill-toggle,
   .pdf-link,
   .footer-reveal {
     transition: none;
@@ -1049,8 +981,7 @@ body {
   .btn:not([download]):hover .btn-arrow,
   .project-row:hover .project-arrow,
   .footer-pill:hover,
-  .footer-pill-ghost:hover,
-  .pill-toggle:hover {
+  .footer-pill-ghost:hover {
     transform: none;
   }
 

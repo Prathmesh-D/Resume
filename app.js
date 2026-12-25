@@ -16,8 +16,6 @@
   const zoomInEl = document.getElementById("zoom-in");
   const zoomOutEl = document.getElementById("zoom-out");
   const zoomResetEl = document.getElementById("zoom-reset");
-  const pillToggleEl = document.getElementById("pill-toggle");
-  const pillMenuEl = document.getElementById("pill-menu");
 
   const MIN_ZOOM = 0.75;
   const MAX_ZOOM = 2.8;
@@ -308,7 +306,7 @@
     });
 
     sheetEl.addEventListener("click", (e) => {
-      if (!window.matchMedia("(max-width: 768px)").matches) return;
+      if (!window.matchMedia("(max-width: 768px), (pointer: coarse)").matches) return;
       if (e.target.closest("a") || e.target.closest("button")) return;
 
       // Ignore drag/scroll releases
@@ -339,40 +337,6 @@
       }
     }, 180);
   });
-
-  // Floating pill menu toggle
-  if (pillToggleEl && pillMenuEl) {
-    const closeMenu = () => {
-      pillMenuEl.hidden = true;
-      pillToggleEl.setAttribute("aria-expanded", "false");
-    };
-
-    pillToggleEl.addEventListener("click", (e) => {
-      e.stopPropagation();
-      const opening = pillMenuEl.hidden;
-      pillMenuEl.hidden = !opening;
-      pillToggleEl.setAttribute("aria-expanded", String(opening));
-    });
-
-    pillMenuEl.addEventListener("click", (e) => {
-      if (e.target.closest("a")) {
-        closeMenu();
-      }
-    });
-
-    document.addEventListener("click", (e) => {
-      if (!pillMenuEl.hidden && !e.target.closest(".pill-nav")) {
-        closeMenu();
-      }
-    });
-
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !pillMenuEl.hidden) {
-        closeMenu();
-        pillToggleEl.focus();
-      }
-    });
-  }
 
   // Subtle fade-in and up scroll animation for footer elements + Prathmesh wordmark
   function initFooterReveal() {
