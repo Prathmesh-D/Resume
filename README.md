@@ -1,83 +1,69 @@
-# 👨‍💻 Prathmesh Deshkar – Resume & Portfolio
-Welcome to my GitHub resume repository! This serves as a **central hub for my resume, project highlights, certifications**, and professional development. Whether you're a recruiter, mentor, or collaborator — thank you for visiting!
+# Prathmesh Deshkar — Resume
+
+Live Resume: [resume.spyguy.dev](https://resume.spyguy.dev)
 
 ---
 
-## 📄 Resume (Always Updated)
-📥 [Click here to view my latest resume (PDF)](https://prathmesh-d.github.io/Resume/PrathmeshResume.pdf)
+## About
+
+I am a software engineer and B.Tech student in Information Technology at **Madhav Institute of Technology and Science**, focused on Java full-stack development, backend engineering, application security, and AI-powered applications.
+
+I designed and shipped **Sentra**, a full-stack encrypted file-sharing platform using AES-256-GCM encryption and JWT authentication across web and desktop, and **Recruvia**, an AI-powered resume screening platform using the Gemini API. My research on AES encryption was published in IJSRD (Vol. 12, Issue 4).
 
 ---
 
-## 👋 About Me
-I'm a software developer and **B.Tech student in Information Technology** at **Madhav Institute of Technology and Science**, building at the intersection of full-stack development and applied security. I designed and shipped **Sentra** - a full-stack encrypted file-sharing platform with AES-256-GCM encryption, JWT-based auth, and dual-platform delivery across web and desktop.
+## Skills
 
-My research on AES encryption was published in IJSRD (Vol. 12, Issue 4), reflecting my interest in understanding security from first principles. I work primarily in Java and TypeScript, with hands-on experience across the full stack: React frontends, custom HTTP backends, MongoDB, and cloud deployment on Render.
-
-Always building something. Always learning something harder.
-
----
-
-## 🛠️ Skills
-- **Languages & Frontend**: Java, TypeScript, JavaScript, HTML/CSS, React, Next.js, Vite, Tailwind CSS, Radix UI
-- **Backend & Database**: Java 21, REST API, JDBC, Gradle, JWT, MongoDB Atlas, GridFS, MySQL, PostgreSQL, Prisma
-- **Security**: AES-256-GCM, RSA, JWT, jBCrypt, AES-192
-- **DevOps & Tools**: Docker, Render, Vercel, Electron, GitHub Actions, VS Code, Git, Linux, Kali Linux
-- **Core CS**: Data Structures, Algorithms, OOP, Time & Space Complexity
+- **Languages & Frontend:** Java, Python, TypeScript, JavaScript, HTML/CSS, React, Next.js, Vite, Tailwind CSS
+- **Backend & Databases:** Java 21, Node.js, REST APIs, JDBC, Gradle, JWT, MongoDB Atlas, GridFS, PostgreSQL, MySQL, Prisma
+- **Security:** AES-256-GCM, AES-192, RSA, JWT, jBCrypt
+- **AI:** Generative AI, LLM Integration, Prompt Engineering, Gemini API, Zod
+- **DevOps & Tools:** Docker, Git, GitHub, GitHub Actions, Linux, Vercel, Render, Electron
+- **Core CS:** Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks
 
 ---
 
-## 🚀 Projects
+## Projects
 
-### 🔐 [Sentra – Encrypted File Sharing Platform](https://github.com/Prathmesh-D/Sentra)
-> *2025 – Present*
-Full-stack encrypted file-sharing platform with a React + TypeScript frontend and Java 21 custom HTTP backend, deployed on Render. Features AES-256-GCM encryption, RSA key wrapping, JWT auth with HttpOnly cookies, refresh tokens, and rate limiting. Uses MongoDB Atlas + GridFS for encrypted storage with inbox/outbox lifecycle, file expiry, and self-destruct logic. Shipped as both a web app (Vite + Tailwind) and a Windows desktop app via Electron with auto-update via GitHub Releases.
+### Sentra — Encrypted File Sharing Platform (`2026`)
+[Live](https://sentra.spyguy.dev) · [GitHub](https://github.com/Prathmesh-D/Sentra)
 
-### 🍒 [Recruvia – AI Applicant Tracking System](https://github.com/Prathmesh-D/Recruvia)
-> *2026*
-Intelligent Applicant Tracking System using Google Gemini 2.0 Flash to parse resumes and dynamically rank candidates against Job Descriptions. Features a fully responsive Neobrutalist UI powered by Tailwind CSS v4 and Framer Motion, real-time AI scoring metrics streamed via Server-Sent Events (SSE), and a robust relational database backend managed with Prisma and PostgreSQL.
+Full-stack encrypted file-sharing platform with a React + TypeScript frontend and a Java 21 custom HTTP backend. Features AES-256-GCM encryption, RSA key wrapping, JWT auth with HttpOnly cookies, refresh tokens, and rate limiting. Uses MongoDB Atlas + GridFS for encrypted storage with inbox/outbox lifecycle and file expiry, shipped across web and Windows desktop via Electron.
 
----
+### Recruvia — AI-Powered Resume Screening Platform (`2026`)
+[Live](https://recruvia.spyguy.dev) · [GitHub](https://github.com/Prathmesh-D/Recruvia)
 
-## 📚 Education
-
-**Madhav Institute of Technology and Science**  
-*B.Tech – Information Technology (2023–2027)*  
-**CGPA:** 8.04 / 10
-
-**Government Polytechnic College, Betul**  
-*Diploma – Computer Science (2021–2024)*  
-**CGPA:** 8.28 / 10
-
-**SSC (10th)**  
-**CGPA:** 8.38 / 10
+AI-powered applicant screening platform built with Next.js, TypeScript, and the Gemini API to parse resumes (PDF, DOCX, TXT) and rank candidates against job descriptions with real-time scoring streamed via Server-Sent Events (SSE), PostgreSQL + Prisma persistence, Zod validation, and prompt-injection safeguards.
 
 ---
 
-## 🏆 Certifications & Virtual Simulations
+## Research Publication
 
-### ☁️ Solutions Architecture Virtual Simulation – **AWS (2025)**
-Designed a scalable hosting architecture on Elastic Beanstalk; documented solution covering functionality and cost breakdown.
-
-### 💼 Software Engineering Virtual Experience – **Walmart (2025)**
-Data structures, software architecture, relational databases, and data munging in a real-world SWE simulation.
-
-### 🛡️ Ethical Hacking – **IIT Jodhpur (2022)**
-Penetration testing, cryptography, and web security using Kali Linux, Metasploit, Nmap, and Burp Suite.
+**Assessing the Impact of Increased MixColumns on AES Encryption Security and Performance**  
+Published in *IJSRD (International Journal of Scientific Research and Development)*, Vol. 12, Issue 4 — 2023.
 
 ---
 
-## 📝 Research Publication
-📘 **Assessing the Impact of Increased MixColumns on AES Encryption Security and Performance**
-Published in IJSRD (International Journal of Scientific Research and Development), Vol. 12, Issue 4 — 2023.
+## Education
+
+- **Madhav Institute of Technology and Science, Gwalior** — B.Tech, Information Technology (2023–2027) · CGPA: `8.04 / 10`
+- **Government Polytechnic College, Betul** — Diploma, Computer Science (2021–2024) · CGPA: `8.28 / 10`
+- **Secondary School Certificate (10th)** — (2021) · `83.8%`
 
 ---
 
-## 📬 Contact
-- 📧 [pdeshkar350@gmail.com](mailto:pdeshkar350@gmail.com)
-- 💼 [linkedin.com/in/prathmesh-deshkar](https://linkedin.com/in/prathmesh-deshkar)
-- 🖥️ [github.com/Prathmesh-D](https://github.com/Prathmesh-D)
-- [portfolio](https://prathmeshdev.framer.website)
+## Certifications & Simulations
+
+- **Walmart — Software Engineering Virtual Simulation (2025):** Data structures, software architecture, and relational databases.
+- **AWS — Solutions Architecture Virtual Simulation (2025):** Scalable hosting architecture on AWS Elastic Beanstalk.
+- **IIT Jodhpur — Ethical Hacking (2022):** Penetration testing, cryptography, and web security.
 
 ---
 
-> 📌 *This repository is regularly updated. Star it to follow my progress!*
+## Contact
+
+- **Resume:** [resume.spyguy.dev](https://resume.spyguy.dev)
+- **Portfolio:** [prathmeshdev.framer.website](https://prathmeshdev.framer.website)
+- **Email:** [pdeshkar350@gmail.com](mailto:pdeshkar350@gmail.com)
+- **LinkedIn:** [linkedin.com/in/prathmesh-deshkar](https://linkedin.com/in/prathmesh-deshkar)
+- **GitHub:** [github.com/Prathmesh-D](https://github.com/Prathmesh-D)

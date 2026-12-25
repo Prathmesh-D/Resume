@@ -1,14 +1,300 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prathmesh Deshkar | Resume</title>
-    <meta http-equiv="refresh" content="0; url=/PrathmeshResume.pdf">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#141414">
+
+  <title>Prathmesh Deshkar | Resume</title>
+  <meta name="description" content="Resume of Prathmesh Deshkar, Software Engineer.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <p>Opening resume...</p>
-    <a href="/PrathmeshResume.pdf">View Resume</a>
+<body id="top">
+  <!-- Subtle monochrome paper grain overlay (no gradients) -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="split-layout">
+    <!-- Left dark sticky sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <h1 class="headline">SOFTWARE<br>ENGINEER</h1>
+
+        <p class="subtitle">
+          Java Full-Stack Development, Backend Engineering and AI-Powered Applications.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            href="PrathmeshResume.pdf"
+            download="PrathmeshResume.pdf"
+            class="btn btn-light"
+          >
+            <span>Download Resume</span>
+          </a>
+
+          <a
+            href="https://prathmeshdev.framer.website/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-light"
+          >
+            <span>Portfolio</span>
+          </a>
+        </div>
+
+        <div class="portfolio-action">
+          <a
+            href="https://prathmeshdev.framer.website/work#hero-section"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-light"
+          >
+            <span>View Work</span>
+            <span class="btn-arrow" aria-hidden="true">&#x2197;</span>
+          </a>
+        </div>
+
+        <div class="social-actions" aria-label="Quick contact and social links">
+          <a
+            href="https://github.com/Prathmesh-D"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icon-btn"
+            aria-label="GitHub"
+            data-tooltip="GitHub"
+          >
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+            </svg>
+          </a>
+
+          <a
+            href="https://linkedin.com/in/prathmesh-deshkar/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icon-btn"
+            aria-label="LinkedIn"
+            data-tooltip="LinkedIn"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+            </svg>
+          </a>
+
+          <button
+            type="button"
+            id="copy-contact"
+            class="icon-btn"
+            aria-label="Copy phone number"
+            data-tooltip="Copy number"
+          >
+            <svg class="icon-copy" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="icon-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </button>
+
+          <a
+            href="mailto:pdeshkar350@gmail.com"
+            class="icon-btn"
+            aria-label="Email Prathmesh"
+            data-tooltip="Email"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <section class="sidebar-projects" aria-label="Featured projects">
+        <h2 class="projects-heading">/Projects</h2>
+
+        <ul class="projects-list">
+          <li>
+            <a
+              href="https://sentra.spyguy.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-row"
+            >
+              <span class="project-name">Sentra</span>
+              <span class="project-desc">
+                <span>Encrypted file sharing</span>
+                <span class="project-arrow" aria-hidden="true">&#x2197;</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://recruvia.spyguy.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-row"
+            >
+              <span class="project-name">Recruvia</span>
+              <span class="project-desc">
+                <span>AI resume screening</span>
+                <span class="project-arrow" aria-hidden="true">&#x2197;</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </aside>
+
+    <!-- Right warm off-white resume stage -->
+    <main id="resume" class="resume-stage" aria-label="Resume document">
+      <div class="sheet-stage">
+        <div class="sheet-controls" id="zoom-controls" aria-label="Resume zoom controls">
+          <button type="button" id="zoom-out" class="zoom-btn" aria-label="Zoom out resume">&minus;</button>
+          <button type="button" id="zoom-reset" class="zoom-btn zoom-readout" aria-label="Reset resume zoom to 100%">100%</button>
+          <button type="button" id="zoom-in" class="zoom-btn" aria-label="Zoom in resume">+</button>
+        </div>
+
+        <div class="sheet-scroller" id="sheet-scroller">
+          <div class="sheet-zoom-wrap" id="sheet-zoom-wrap">
+            <div class="sheet" id="resume-sheet">
+              <div id="pdf-pages" class="pdf-pages" aria-label="Prathmesh Deshkar Resume PDF">
+                <!-- Placeholder reserves US Letter aspect ratio until PDF.js paints -->
+                <div class="pdf-placeholder" id="pdf-placeholder" aria-hidden="true"></div>
+              </div>
+
+              <div class="resume-fallback" id="resume-fallback" hidden>
+                <p class="fallback-title">PDF preview unavailable in this browser.</p>
+                <p class="fallback-note">You can still open or download the full resume directly.</p>
+                <div class="fallback-actions">
+                  <a href="PrathmeshResume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+                    <span>Open Resume</span>
+                    <span class="btn-arrow" aria-hidden="true">&#x2197;</span>
+                  </a>
+                  <a href="PrathmeshResume.pdf" download="PrathmeshResume.pdf" class="btn btn-outline">
+                    <span>Download PDF</span>
+                  </a>
+                </div>
+              </div>
+
+              <noscript>
+                <div class="resume-fallback">
+                  <p class="fallback-title">JavaScript is turned off.</p>
+                  <p class="fallback-note">Open or download the PDF resume directly below.</p>
+                  <div class="fallback-actions">
+                    <a href="PrathmeshResume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+                      <span>Open Resume</span>
+                      <span class="btn-arrow" aria-hidden="true">&#x2197;</span>
+                    </a>
+                    <a href="PrathmeshResume.pdf" download="PrathmeshResume.pdf" class="btn btn-outline">
+                      <span>Download PDF</span>
+                    </a>
+                  </div>
+                </div>
+              </noscript>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Dark Footer matching portfolio -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <p class="footer-tagline">
+          Turning<br>
+          Problems<br>
+          into<br>
+          Products.
+        </p>
+
+        <div class="footer-col">
+          <p class="footer-label">/Quick links</p>
+          <div class="footer-pills">
+            <a href="#resume" class="footer-pill">Resume</a>
+            <a href="PrathmeshResume.pdf" download="PrathmeshResume.pdf" class="footer-pill">Download</a>
+            <a href="https://github.com/Prathmesh-D" target="_blank" rel="noopener noreferrer" class="footer-pill">GitHub</a>
+            <a href="https://linkedin.com/in/prathmesh-deshkar/" target="_blank" rel="noopener noreferrer" class="footer-pill">LinkedIn</a>
+            <a href="mailto:pdeshkar350@gmail.com" class="footer-pill">Email</a>
+            <a href="https://prathmeshdev.framer.website/" target="_blank" rel="noopener noreferrer" class="footer-pill-ghost">
+              <span>Portfolio</span>
+              <span class="footer-arrow" aria-hidden="true">&#x2197;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-label">/Contact</p>
+          <a href="mailto:pdeshkar350@gmail.com" class="footer-contact">pdeshkar350@gmail.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-wordmark" aria-hidden="true">Prathmesh</div>
+  </footer>
+
+  <!-- Floating dark pill navigation -->
+  <nav class="pill-nav" aria-label="Primary navigation">
+    <div class="pill-menu" id="pill-menu" hidden>
+      <a href="#resume" class="pill-menu-link">Resume</a>
+      <a href="PrathmeshResume.pdf" download="PrathmeshResume.pdf" class="pill-menu-link">Download PDF</a>
+      <a href="https://prathmeshdev.framer.website/work#hero-section" target="_blank" rel="noopener noreferrer" class="pill-menu-link">
+        <span>Portfolio</span>
+        <span aria-hidden="true">&#x2197;</span>
+      </a>
+      <a href="https://github.com/Prathmesh-D" target="_blank" rel="noopener noreferrer" class="pill-menu-link">
+        <span>GitHub</span>
+        <span aria-hidden="true">&#x2197;</span>
+      </a>
+      <a href="https://linkedin.com/in/prathmesh-deshkar/" target="_blank" rel="noopener noreferrer" class="pill-menu-link">
+        <span>LinkedIn</span>
+        <span aria-hidden="true">&#x2197;</span>
+      </a>
+      <a href="mailto:pdeshkar350@gmail.com" class="pill-menu-link">Email</a>
+    </div>
+
+    <div class="pill-bar">
+      <a href="#top" class="pill-brand">Prathmesh</a>
+
+      <a
+        href="PrathmeshResume.pdf"
+        download="PrathmeshResume.pdf"
+        class="pill-download-mobile"
+        aria-label="Download Resume PDF"
+      >
+        <span>Download</span>
+        <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+          <path d="M6 2v6.75M3 6.25 6 9.25l3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <button
+        type="button"
+        class="pill-toggle"
+        id="pill-toggle"
+        aria-expanded="false"
+        aria-controls="pill-menu"
+        aria-label="Open menu"
+      >
+        <svg width="16" height="4" viewBox="0 0 16 4" fill="none" aria-hidden="true">
+          <circle cx="2" cy="2" r="1.5" fill="currentColor"/>
+          <circle cx="8" cy="2" r="1.5" fill="currentColor"/>
+          <circle cx="14" cy="2" r="1.5" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PDF.js (v3.11.174) from cdnjs with plain fallback if loading fails -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="app.js"></script>
 </body>
 </html>
