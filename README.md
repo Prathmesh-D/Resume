@@ -1,4 +1,4 @@
-# Prathmesh Deshkar — Resume
+# Prathmesh Deshkar | Resume
 
 Live Resume: [resume.spyguy.dev](https://resume.spyguy.dev)
 
@@ -25,12 +25,12 @@ I designed and shipped **Sentra**, a full-stack encrypted file-sharing platform 
 
 ## Projects
 
-### Sentra — Encrypted File Sharing Platform (`2026`)
+### Sentra | Encrypted File Sharing Platform (`2026`)
 [Live](https://sentra.spyguy.dev) · [GitHub](https://github.com/Prathmesh-D/Sentra)
 
 Full-stack encrypted file-sharing platform with a React + TypeScript frontend and a Java 21 custom HTTP backend. Features AES-256-GCM encryption, RSA key wrapping, JWT auth with HttpOnly cookies, refresh tokens, and rate limiting. Uses MongoDB Atlas + GridFS for encrypted storage with inbox/outbox lifecycle and file expiry, shipped across web and Windows desktop via Electron.
 
-### Recruvia — AI-Powered Resume Screening Platform (`2026`)
+### Recruvia | AI-Powered Resume Screening Platform (`2026`)
 [Live](https://recruvia.spyguy.dev) · [GitHub](https://github.com/Prathmesh-D/Recruvia)
 
 AI-powered applicant screening platform built with Next.js, TypeScript, and the Gemini API to parse resumes (PDF, DOCX, TXT) and rank candidates against job descriptions with real-time scoring streamed via Server-Sent Events (SSE), PostgreSQL + Prisma persistence, Zod validation, and prompt-injection safeguards.
@@ -40,23 +40,23 @@ AI-powered applicant screening platform built with Next.js, TypeScript, and the 
 ## Research Publication
 
 **Assessing the Impact of Increased MixColumns on AES Encryption Security and Performance**  
-Published in *IJSRD (International Journal of Scientific Research and Development)*, Vol. 12, Issue 4 — 2023.
+Published in *IJSRD (International Journal of Scientific Research and Development)*, Vol. 12, Issue 4, 2023.
 
 ---
 
 ## Education
 
-- **Madhav Institute of Technology and Science, Gwalior** — B.Tech, Information Technology (2023–2027) · CGPA: `8.04 / 10`
-- **Government Polytechnic College, Betul** — Diploma, Computer Science (2021–2024) · CGPA: `8.28 / 10`
-- **Secondary School Certificate (10th)** — (2021) · `83.8%`
+- **Madhav Institute of Technology and Science, Gwalior** | B.Tech, Information Technology (2023-2027) · CGPA: `8.04 / 10`
+- **Government Polytechnic College, Betul** | Diploma, Computer Science (2021-2024) · CGPA: `8.28 / 10`
+- **Secondary School Certificate (10th)** | (2021) · `83.8%`
 
 ---
 
 ## Certifications & Simulations
 
-- **Walmart — Software Engineering Virtual Simulation (2025):** Data structures, software architecture, and relational databases.
-- **AWS — Solutions Architecture Virtual Simulation (2025):** Scalable hosting architecture on AWS Elastic Beanstalk.
-- **IIT Jodhpur — Ethical Hacking (2022):** Penetration testing, cryptography, and web security.
+- **Walmart | Software Engineering Virtual Simulation (2025):** Data structures, software architecture, and relational databases.
+- **AWS | Solutions Architecture Virtual Simulation (2025):** Scalable hosting architecture on AWS Elastic Beanstalk.
+- **IIT Jodhpur | Ethical Hacking (2022):** Penetration testing, cryptography, and web security.
 
 ---
 

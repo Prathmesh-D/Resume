@@ -1004,3 +1004,138 @@ body {
         transform: none;
     }
 }
+
+/* =========================================================
+   Custom 404 Page
+   ========================================================= */
+
+.page-404 {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--ink);
+    color: var(--bg);
+}
+
+.page-404 .grain {
+    z-index: 2;
+    opacity: 0.065;
+    mix-blend-mode: screen;
+}
+
+.not-found-main {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+}
+
+.not-found-wrap {
+    width: 100%;
+    max-width: 760px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.not-found-kicker {
+    font-family: var(--font-mono);
+    font-size: 15px;
+    letter-spacing: -0.01em;
+    color: var(--sidebar-muted);
+    margin-bottom: 16px;
+}
+
+.not-found-stage {
+    position: relative;
+    width: min(100%, 620px);
+    margin-bottom: 18px;
+}
+
+.not-found-art {
+    display: block;
+    width: 100%;
+    height: auto;
+    user-select: none;
+    pointer-events: none;
+}
+
+.trinket {
+    position: absolute;
+    pointer-events: none;
+    color: var(--sidebar-muted);
+    opacity: 0.72;
+}
+
+.trinket-left {
+    left: -10px;
+    top: 32%;
+    transform: rotate(-10deg);
+}
+
+.trinket-top {
+    left: 26%;
+    top: -12px;
+}
+
+.not-found-code {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(40px, 5.5vw, 58px);
+    line-height: 0.92;
+    letter-spacing: -0.055em;
+    color: var(--bg);
+}
+
+.not-found-title {
+    margin-top: 10px;
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(16px, 2.2vw, 21px);
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+    color: var(--sidebar-muted);
+}
+
+.not-found-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.btn-dark-outline {
+    background-color: transparent;
+    color: var(--bg);
+    border-color: rgba(242, 240, 236, 0.24);
+}
+
+.btn-dark-outline:hover {
+    background-color: #20201E;
+    border-color: rgba(242, 240, 236, 0.5);
+}
+
+.page-404 *:focus-visible {
+    outline-color: var(--bg);
+}
+
+@media (max-width: 640px) {
+    .trinket-left {
+        left: 0;
+        width: 28px;
+        height: 28px;
+    }
+
+    .trinket-top {
+        top: -8px;
+        width: 34px;
+        height: 26px;
+    }
+}
