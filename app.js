@@ -343,10 +343,10 @@
     const footer = document.querySelector(".site-footer");
     if (!footer) return;
 
-    const targets = footer.querySelectorAll(
-      ".footer-tagline, .footer-col, .footer-wordmark"
-    );
-    if (!targets.length) return;
+    const topSections = footer.querySelectorAll(".footer-tagline, .footer-col");
+    const wordmark = footer.querySelector(".footer-wordmark");
+    const allTargets = [...topSections, ...(wordmark ? [wordmark] : [])];
+    if (!allTargets.length) return;
 
     const reducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
@@ -356,23 +356,33 @@
       return;
     }
 
-    targets.forEach((el, index) => {
+    const isMobileFooter = window.matchMedia("(max-width: 1024px)").matches;
+
+    topSections.forEach((el) => {
       el.classList.add("footer-reveal");
-      el.style.setProperty("--reveal-delay", `${index * 65}ms`);
+      el.style.setProperty("--reveal-delay", "120ms");
     });
+
+    if (wordmark) {
+      wordmark.classList.add("footer-reveal");
+      wordmark.style.setProperty(
+        "--reveal-delay",
+        isMobileFooter ? "100ms" : "320ms"
+      );
+    }
 
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
+          allTargets.forEach((el) => el.classList.add("is-visible"));
+          observer.disconnect();
         });
       },
-      { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
+      { threshold: isMobileFooter ? 0.2 : 0.32 }
     );
 
-    targets.forEach((el) => observer.observe(el));
+    observer.observe(footer);
   }
 
   // Copy contact email button
