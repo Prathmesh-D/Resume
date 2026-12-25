@@ -88,6 +88,42 @@
     container.appendChild(layer);
   }
 
+  async function attachInteractiveLayers(page, baseViewport, displayViewport, pageWrap) {
+    // Selectable text layer + clickable link annotations attached after canvas paints
+    const textPromise =
+      typeof window.pdfjsLib.renderTextLayer === "function"
+        ? (async () => {
+            const textLayerDiv = document.createElement("div");
+            textLayerDiv.className = "textLayer";
+            textLayerDiv.style.setProperty("--scale-factor", String(displayViewport.scale));
+            pageWrap.appendChild(textLayerDiv);
+
+            try {
+              const textContent = await page.getTextContent();
+              await window.pdfjsLib.renderTextLayer({
+                textContentSource: textContent,
+                container: textLayerDiv,
+                viewport: displayViewport,
+                textDivs: [],
+              }).promise;
+            } catch (_textErr) {
+              textLayerDiv.remove();
+            }
+          })()
+        : Promise.resolve();
+
+    const linksPromise = (async () => {
+      try {
+        const annotations = await page.getAnnotations();
+        addLinkAnnotations(annotations, baseViewport, pageWrap);
+      } catch (_annotErr) {
+        // Non-fatal if annotations fail
+      }
+    })();
+
+    await Promise.all([textPromise, linksPromise]);
+  }
+
   async function renderAllPages() {
     if (!pdfDoc || !pagesEl || !sheetEl) return;
 
@@ -98,7 +134,8 @@
     const dpr = Math.min(window.devicePixelRatio || 1, 3);
     const minMultiplier = cssWidth < 600 ? 2.5 : Math.max(dpr, 2);
     const maxCanvasWidth = 2600;
-    const fragment = document.createDocumentFragment();
+    const layerTasks = [];
+    let clearedPlaceholder = false;
 
     for (let pageNum = 1; pageNum <= pdfDoc.numPages; pageNum++) {
       const page = await pdfDoc.getPage(pageNum);
@@ -123,35 +160,19 @@
         viewport: renderViewport,
       }).promise;
 
-      // Selectable text layer for copying email / phone / searching with Ctrl+F
-      if (typeof window.pdfjsLib.renderTextLayer === "function") {
-        const textLayerDiv = document.createElement("div");
-        textLayerDiv.className = "textLayer";
-        textLayerDiv.style.setProperty("--scale-factor", String(displayViewport.scale));
-        pageWrap.appendChild(textLayerDiv);
-
-        try {
-          const textContent = await page.getTextContent();
-          await window.pdfjsLib.renderTextLayer({
-            textContentSource: textContent,
-            container: textLayerDiv,
-            viewport: displayViewport,
-            textDivs: [],
-          }).promise;
-        } catch (_textErr) {
-          textLayerDiv.remove();
-        }
+      // Paint the sharp canvas immediately without waiting for text/link layers
+      if (!clearedPlaceholder) {
+        pagesEl.innerHTML = "";
+        clearedPlaceholder = true;
       }
+      pagesEl.appendChild(pageWrap);
 
-      // Clickable links scaled in % so they stay aligned at any screen width or zoom
-      const annotations = await page.getAnnotations();
-      addLinkAnnotations(annotations, baseViewport, pageWrap);
-
-      fragment.appendChild(pageWrap);
+      layerTasks.push(
+        attachInteractiveLayers(page, baseViewport, displayViewport, pageWrap)
+      );
     }
 
-    pagesEl.innerHTML = "";
-    pagesEl.appendChild(fragment);
+    await Promise.all(layerTasks);
   }
 
   async function initPdf() {
