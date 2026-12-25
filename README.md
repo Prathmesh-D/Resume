@@ -36,11 +36,6 @@ Full-stack encrypted file-sharing platform with a React + TypeScript frontend an
 > *2026*
 Intelligent Applicant Tracking System using Google Gemini 2.0 Flash to parse resumes and dynamically rank candidates against Job Descriptions. Features a fully responsive Neobrutalist UI powered by Tailwind CSS v4 and Framer Motion, real-time AI scoring metrics streamed via Server-Sent Events (SSE), and a robust relational database backend managed with Prisma and PostgreSQL.
 
-### 🔐 [Enhanced AES-192 Algorithm – Research Implementation](https://github.com/Prathmesh-D/Enhanced-AES-192-Encryption-with-Repeated-MixColumns)
-> *Jan 2023 – Dec 2023*
-Built a custom AES-192 encryption tool based on published research. Evaluated security-performance trade-offs using entropy, avalanche effect, and execution time analysis. Results published in IJSRD.
-
-
 ---
 
 ## 📚 Education
@@ -81,6 +76,7 @@ Published in IJSRD (International Journal of Scientific Research and Development
 - 📧 [pdeshkar350@gmail.com](mailto:pdeshkar350@gmail.com)
 - 💼 [linkedin.com/in/prathmesh-deshkar](https://linkedin.com/in/prathmesh-deshkar)
 - 🖥️ [github.com/Prathmesh-D](https://github.com/Prathmesh-D)
+- [portfolio](https://prathmeshdev.framer.website)
 
 ---
 
